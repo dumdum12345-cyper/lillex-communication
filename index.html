@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lillex Communication Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Lillex Communication</h1>
+      <p class="muted">Samsung Galaxy S, Note, Fold and Flip phones</p>
+    </div>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#signin">Sign In</a>
+      <a href="?admin">Admin</a>
+    </nav>
+  </header>
+
+  <main id="customerPage">
+    <section id="signin" class="card auth-card">
+      <h2>Customer Sign In</h2>
+      <form id="signInForm">
+        <label>Email
+          <input type="email" required placeholder="you@example.com" />
+        </label>
+        <label>Password
+          <input type="password" required placeholder="Enter password" />
+        </label>
+        <button type="submit">Sign In</button>
+      </form>
+      <button id="googleLogin" class="google-btn" type="button">Continue with Google</button>
+      <a href="#" id="forgotPassword">Forgot password?</a>
+      <p class="muted small">Google login needs backend OAuth setup.</p>
+    </section>
+
+    <section id="products" class="card">
+      <h2>Available Phones</h2>
+      <p class="muted">Memory options: 64GB to 1TB</p>
+      <div id="productGrid" class="grid"></div>
+    </section>
+  </main>
+
+  <main id="adminPage" class="hidden">
+    <section class="admin-hero">
+      <h2>Store Access</h2>
+      <p>Authorised personnel only</p>
+      <form id="adminLoginForm" class="card">
+        <label>Admin Email
+          <input type="email" value="nobelilian52@gmail.com" required />
+        </label>
+        <label>Password
+          <input type="password" placeholder="Enter admin password" required />
+        </label>
+        <button type="submit">Sign In</button>
+        <a href="./">Back to customer login</a>
+      </form>
+    </section>
+
+    <section class="card admin-panel">
+      <h3>Admin Dashboard</h3>
+      <p class="muted">Admin contact: 08132918894</p>
+      <div class="stats">
+        <article><h4 id="totalProducts">0</h4><p>Total Products</p></article>
+        <article><h4>₦</h4><p>All prices in Naira</p></article>
+      </div>
+      <h4>Add New Product</h4>
+      <form id="addProductForm" class="admin-form">
+        <input name="name" placeholder="Product name" required />
+        <input name="series" placeholder="Series: S / Note / Fold / Flip" required />
+        <input name="memory" placeholder="Memory: 64GB - 1TB" required />
+        <input name="color" placeholder="Color" required />
+        <input name="price" type="number" placeholder="Price in ₦" required />
+        <button type="submit">Add Product</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
